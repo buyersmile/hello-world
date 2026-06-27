@@ -1,2 +1,4 @@
-# hello-world
-ที่เก็บข้อมูลนี้มีไว้สำหรับฝึกฝน GitHub
+
+git add .github/workflows/deploy.yml
+git commit -m "เพิ่ม workflow สำหรับ deploy GitHub Pages"
+git push origin main
